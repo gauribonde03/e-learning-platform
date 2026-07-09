@@ -1,0 +1,147 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 70px;
+    background:white;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+}
+
+nav h2{
+    color:#6C63FF;
+    font-size:30px;
+}
+
+nav div{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#555;
+    font-size:18px;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#6C63FF;
+}
+
+nav a.active{
+    color:#6C63FF;
+    border-bottom:3px solid #6C63FF;
+    padding-bottom:5px;
+}
+
+/* Pages */
+
+.page{
+    min-height:85vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+.page h1{
+    font-size:50px;
+    color:#222;
+    margin-bottom:15px;
+}
+
+.page p{
+    width:650px;
+    max-width:90%;
+    color:#666;
+    line-height:28px;
+    font-size:18px;
+}
+
+/* Button */
+
+button{
+    margin-top:30px;
+    padding:14px 35px;
+    border:none;
+    background:#6C63FF;
+    color:white;
+    border-radius:50px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#564ee6;
+    transform:translateY(-4px);
+}
+
+/* Course Cards */
+
+.card{
+    width:320px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#6C63FF;
+    margin-bottom:10px;
+}
+
+.card p{
+    width:100%;
+    font-size:15px;
+}
+
+/* Cards Container */
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:35px;
+}
+
+/* 404 */
+
+.page a{
+    margin-top:25px;
+    text-decoration:none;
+    color:white;
+    background:#6C63FF;
+    padding:12px 28px;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.page a:hover{
+    background:#564ee6;
+}
